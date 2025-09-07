@@ -1,0 +1,47 @@
+{
+    "name": "PremiumContent",
+    "type": "object",
+    "properties": {
+        "type": {
+            "type": "string",
+            "enum": [
+                "scholarship",
+                "internship",
+                "hackathon",
+                "guidance",
+                "opportunity"
+            ],
+            "description": "Type of premium content"
+        },
+        "title": {
+            "type": "string",
+            "description": "Content title"
+        },
+        "description": {
+            "type": "string",
+            "description": "Content description"
+        },
+        "link": {
+            "type": "string",
+            "description": "External link"
+        },
+        "deadline": {
+            "type": "string",
+            "format": "date",
+            "description": "Application deadline"
+        },
+        "eligibility": {
+            "type": "string",
+            "description": "Eligibility criteria"
+        },
+        "amount": {
+            "type": "string",
+            "description": "Amount/stipend/prize money"
+        }
+    },
+    "required": [
+        "type",
+        "title",
+        "description"
+    ]
+}
