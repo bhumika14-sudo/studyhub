@@ -1,0 +1,57 @@
+{
+    "name": "Course",
+    "type": "object",
+    "properties": {
+        "branch": {
+            "type": "string",
+            "enum": [
+                "CSE-AI",
+                "CSE",
+                "IT",
+                "AI/ML",
+                "ECE-AI",
+                "ECE",
+                "Mathematical and Computing"
+            ],
+            "description": "Branch of engineering"
+        },
+        "year": {
+            "type": "integer",
+            "enum": [
+                1,
+                2,
+                3,
+                4
+            ],
+            "description": "Academic year"
+        },
+        "semester": {
+            "type": "integer",
+            "enum": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "description": "Semester number"
+        },
+        "subject_name": {
+            "type": "string",
+            "description": "Name of the subject"
+        },
+        "subject_code": {
+            "type": "string",
+            "description": "Subject code"
+        }
+    },
+    "required": [
+        "branch",
+        "year",
+        "semester",
+        "subject_name"
+    ]
+}

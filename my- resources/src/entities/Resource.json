@@ -1,0 +1,46 @@
+{
+    "name": "Resource",
+    "type": "object",
+    "properties": {
+        "course_id": {
+            "type": "string",
+            "description": "Reference to course"
+        },
+        "type": {
+            "type": "string",
+            "enum": [
+                "notes",
+                "tutorial_sheets",
+                "previous_year_questions",
+                "books",
+                "youtube_links"
+            ],
+            "description": "Type of resource"
+        },
+        "title": {
+            "type": "string",
+            "description": "Resource title"
+        },
+        "file_url": {
+            "type": "string",
+            "description": "URL to file resource"
+        },
+        "youtube_url": {
+            "type": "string",
+            "description": "YouTube video URL"
+        },
+        "unit": {
+            "type": "integer",
+            "description": "Unit/chapter number"
+        },
+        "description": {
+            "type": "string",
+            "description": "Resource description"
+        }
+    },
+    "required": [
+        "course_id",
+        "type",
+        "title"
+    ]
+}
